@@ -66,10 +66,6 @@ After starting the server, the application will be available on `http://localhos
 
 We welcome contributions from the community. If you wish to contribute to this project, please fork the repository and submit a pull request.
 
-## Author
-
-- **Syed Husnain Haider Bukhari** - *AI Automation Expert & Data Scientist* - [LinkedIn](https://www.linkedin.com/in/syed-husnain-haider-bukhari/) | [Instagram](https://www.instagram.com/revolutionarybukhari/)
-
 ## License
 
 This project is licensed under the MIT License - see the [LICENSE.md](LICENSE.md) file for details.
