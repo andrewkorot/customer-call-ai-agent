@@ -49,7 +49,7 @@ After starting the server, the application will be available on `http://localhos
 ## Project Structure
 
 ```
-/ai-calling-agent
+/customer-call-ai-agent
 │
 ├── app.py                # Flask application entry point
 ├── /modules              # Modular functionalities
