@@ -1,6 +1,6 @@
-# AI Calling Agent using twilio and openai
+# Customer AI Calling Agent using twilio and openai
 
-The AI Calling Agent is an innovative solution designed to automate both inbound and outbound calling processes, currently tailored as a mental health consultant. This project leverages a combination of cutting-edge technologies including Twilio for call handling, OpenAI for intelligent conversation, Pinecone for vector database services, and MongoDB for data persistence.
+The Customer AI Calling Agent is an innovative solution designed to automate both inbound and outbound calling processes, currently tailored as a mental health consultant. This project leverages a combination of cutting-edge technologies including Twilio for call handling, OpenAI for intelligent conversation, Pinecone for vector database services, and MongoDB for data persistence.
 
 ## Features
 
@@ -22,11 +22,11 @@ A step by step series of examples that tell you how to get a development environ
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/revolutionarybukhari/ai-calling-agent.git
+   git clone https://github.com/andrewkorot/customer-call-ai-agent.git
    ```
 2. Navigate to the project directory:
    ```bash
-   cd ai-calling-agent
+   cd customer-call-ai-agent
    ```
 3. Install required packages:
    ```bash
